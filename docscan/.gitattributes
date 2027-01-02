@@ -1,0 +1,3 @@
+# Preserve byte-exact legal text and license notices matching APK assets.
+source/** -text
+licenses/notices/*.txt -text
